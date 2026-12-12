@@ -1,0 +1,30 @@
+{
+  "name": "state-theme",
+  "displayName": "State",
+  "description": "A flat, low-noise dark theme: one background, faint borders, italic comments.",
+  "version": "0.1.0",
+  "publisher": "ilyas-qalandarzoda",
+  "author": "Ilyas Qalandarzoda",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "flat",
+    "minimal"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "State",
+        "uiTheme": "vs-dark",
+        "path": "./themes/state-color-theme.json"
+      }
+    ]
+  }
+}

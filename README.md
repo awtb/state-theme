@@ -1,23 +1,76 @@
 # State
 
-A flat, low-noise dark theme for [Zed](https://zed.dev).
+[![License: MIT](https://img.shields.io/badge/license-MIT-c9ae75?style=flat-square&labelColor=202020)](LICENSE)
+[![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-8ff0a4?style=flat-square&labelColor=202020)](zed/extension.toml)
+[![Zed theme](https://img.shields.io/badge/Zed-theme-62a0ea?style=flat-square&labelColor=202020&logo=zedindustries&logoColor=white)](#zed)
+[![VS Code theme](https://img.shields.io/badge/VS%20Code-theme-62a0ea?style=flat-square&labelColor=202020)](#vs-code)
+[![iTerm2 preset](https://img.shields.io/badge/iTerm2-preset-62a0ea?style=flat-square&labelColor=202020&logo=iterm2&logoColor=white)](#iterm2)
 
-- One background (`#202020`) for the editor, panels, tab bar, title bar and status bar.
-- Faint borders instead of contrasting panel shades.
-- Italic comments, neutral grey inline blame and inlay hints, muted amber for modified files.
+A flat, low-noise dark theme for [Zed](https://zed.dev), [VS Code](https://code.visualstudio.com) and [iTerm2](https://iterm2.com).
+
+![State in Zed](screenshots/zed.png)
+
+## Features
+
+- **One background.** `#202020` for the editor, panels, tab bar, title bar and status bar.
+- **Faint borders** instead of contrasting panel shades.
+- **Quiet details.** Italic comments, neutral grey inline blame and inlay hints, muted amber for modified files.
+- **Same palette everywhere.** The editor themes and the terminal preset share one set of colors.
+
+## Palette
+
+| Color | Hex | Used for |
+| :---: | --- | --- |
+| ![](https://img.shields.io/badge/-%20-202020?style=flat-square) | `#202020` | Background, everywhere |
+| ![](https://img.shields.io/badge/-%20-c061cb?style=flat-square) | `#c061cb` | Keywords |
+| ![](https://img.shields.io/badge/-%20-ffbe6f?style=flat-square) | `#ffbe6f` | Functions |
+| ![](https://img.shields.io/badge/-%20-f99186?style=flat-square) | `#f99186` | Strings |
+| ![](https://img.shields.io/badge/-%20-8ff0a4?style=flat-square) | `#8ff0a4` | Types, numbers |
+| ![](https://img.shields.io/badge/-%20-99c1f1?style=flat-square) | `#99c1f1` | Variables, properties |
+| ![](https://img.shields.io/badge/-%20-62a0ea?style=flat-square) | `#62a0ea` | Constants, operators |
+| ![](https://img.shields.io/badge/-%20-77767b?style=flat-square) | `#77767b` | Comments |
+| ![](https://img.shields.io/badge/-%20-c9ae75?style=flat-square) | `#c9ae75` | Modified files |
 
 ## Install
 
-As a dev extension: run `zed: install dev extension` from the command palette and pick this folder, then choose **State** in `theme selector: toggle`.
+### Zed
 
-Or without the extension: copy `themes/state.json` to `~/.config/zed/themes/` and select **State**.
+As a dev extension: run `zed: install dev extension` from the command palette and pick the `zed/` folder, then choose **State** in `theme selector: toggle`.
 
-## iTerm2
+Or without the extension: copy `zed/themes/state.json` to `~/.config/zed/themes/` and select **State**.
 
-`iterm2/State.itermcolors` is the same palette as an iTerm2 color preset: the theme's terminal ANSI colors, the `#202020` background, and the editor's foreground, cursor and selection. Bright black is lifted from `#404040` to `#666666` so shell autosuggestions and dim text stay readable.
+### VS Code
 
-Double-click the file (or `open iterm2/State.itermcolors`) to import it, then pick **State** under Settings → Profiles → Colors → Color Presets.
+Link the folder into your extensions directory and reload VS Code, then pick **State** in `Preferences: Color Theme`:
+
+```sh
+ln -s "$PWD/vscode" ~/.vscode/extensions/state-theme
+```
+
+Or package it with `npx @vscode/vsce package` inside `vscode/` and install the resulting `.vsix`.
+
+The port covers the flat `#202020` chrome, the faint borders, the syntax palette (TextMate scopes plus semantic tokens) and the terminal ANSI colors.
+
+### iTerm2
+
+Double-click `iterm2/State.itermcolors` (or run `open iterm2/State.itermcolors`) to import it, then pick **State** under Settings → Profiles → Colors → Color Presets.
+
+The preset carries the theme's terminal ANSI colors, the `#202020` background, and the editor's foreground, cursor and selection.
+
+![State in iTerm2](screenshots/iterm2.png)
+
+## Repository layout
+
+| Folder    | What it is                                           |
+| --------- | ---------------------------------------------------- |
+| `zed/`    | Zed extension. The source of truth for the palette.  |
+| `vscode/` | VS Code extension, ported from the Zed theme.        |
+| `iterm2/` | iTerm2 color preset with the same terminal palette.  |
 
 ## Credits
 
-Derived from the dark variant of [Slate](https://github.com/someone13574/zed-slate-theme) by Owen Law; the syntax palette is Slate's. Slate is MIT-licensed.
+Derived from the dark variant of [Slate](https://github.com/someone13574/zed-slate-theme) by Owen Law; the syntax palette is Slate's.
+
+## License
+
+[MIT](LICENSE). Slate is also MIT-licensed, and its copyright notice is kept in the license file.
