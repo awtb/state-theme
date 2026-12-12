@@ -1,6 +1,6 @@
 id = "state"
 name = "State"
-version = "0.1.0"
+version = "0.1.1"
 schema_version = 1
 description = "A flat, low-noise dark theme: one background, faint borders, italic comments."
 authors = ["Ilyas Qalandarzoda"]
