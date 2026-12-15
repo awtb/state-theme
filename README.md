@@ -1,7 +1,7 @@
 # State
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-c9ae75?style=flat-square&labelColor=17191d)](LICENSE)
-[![Version 0.5.0](https://img.shields.io/badge/version-0.5.0-8ff0a4?style=flat-square&labelColor=17191d)](zed/extension.toml)
+[![Version 0.5.1](https://img.shields.io/badge/version-0.5.1-8ff0a4?style=flat-square&labelColor=17191d)](zed/extension.toml)
 [![Zed theme](https://img.shields.io/badge/Zed-theme-62a0ea?style=flat-square&labelColor=17191d&logo=zedindustries&logoColor=white)](#zed)
 [![VS Code theme](https://img.shields.io/badge/VS%20Code-theme-62a0ea?style=flat-square&labelColor=17191d)](#vs-code)
 [![iTerm2 preset](https://img.shields.io/badge/iTerm2-preset-62a0ea?style=flat-square&labelColor=17191d&logo=iterm2&logoColor=white)](#iterm2)
