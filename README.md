@@ -1,19 +1,19 @@
 # State
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-c9ae75?style=flat-square&labelColor=202020)](LICENSE)
-[![Version 0.5.0](https://img.shields.io/badge/version-0.5.0-8ff0a4?style=flat-square&labelColor=202020)](zed/extension.toml)
-[![Zed theme](https://img.shields.io/badge/Zed-theme-62a0ea?style=flat-square&labelColor=202020&logo=zedindustries&logoColor=white)](#zed)
-[![VS Code theme](https://img.shields.io/badge/VS%20Code-theme-62a0ea?style=flat-square&labelColor=202020)](#vs-code)
-[![iTerm2 preset](https://img.shields.io/badge/iTerm2-preset-62a0ea?style=flat-square&labelColor=202020&logo=iterm2&logoColor=white)](#iterm2)
+[![License: MIT](https://img.shields.io/badge/license-MIT-c9ae75?style=flat-square&labelColor=17191d)](LICENSE)
+[![Version 0.5.0](https://img.shields.io/badge/version-0.5.0-8ff0a4?style=flat-square&labelColor=17191d)](zed/extension.toml)
+[![Zed theme](https://img.shields.io/badge/Zed-theme-62a0ea?style=flat-square&labelColor=17191d&logo=zedindustries&logoColor=white)](#zed)
+[![VS Code theme](https://img.shields.io/badge/VS%20Code-theme-62a0ea?style=flat-square&labelColor=17191d)](#vs-code)
+[![iTerm2 preset](https://img.shields.io/badge/iTerm2-preset-62a0ea?style=flat-square&labelColor=17191d&logo=iterm2&logoColor=white)](#iterm2)
 
 A flat, low-noise dark theme for [Zed](https://zed.dev), [VS Code](https://code.visualstudio.com) and [iTerm2](https://iterm2.com).
 
-![State Ash in Zed](screenshots/zed.png)
+![State Graphite in Zed](screenshots/zed-graphite.png)
 
 ## Features
 
-- **One background.** `#202020` for the editor, panels, tab bar, title bar and status bar.
-- **Six variants.** **State Ash** on neutral `#202020`, **State Graphite** on a cooler, slightly darker `#17191d`, **State Midnight** on a deep blue-black `#0d1117`, **State Black** on pure `#000000`, **State Indigo** on a violet-tinted `#1a1b26`, and **State Carbon** on a neutral near-black `#121212`. Everything else is identical.
+- **One background.** A single color (`#17191d` in State Graphite) for the editor, panels, tab bar, title bar and status bar.
+- **Six variants.** **State Graphite** on a cool charcoal `#17191d`, **State Ash** on a lighter neutral `#202020`, **State Midnight** on a deep blue-black `#0d1117`, **State Black** on pure `#000000`, **State Indigo** on a violet-tinted `#1a1b26`, and **State Carbon** on a neutral near-black `#121212`. Everything else is identical.
 - **Faint borders** instead of contrasting panel shades.
 - **Quiet details.** Italic comments, neutral grey inline blame and inlay hints, muted amber for modified files.
 - **Same palette everywhere.** The editor themes and the terminal preset share one set of colors.
@@ -22,9 +22,9 @@ A flat, low-noise dark theme for [Zed](https://zed.dev), [VS Code](https://code.
 
 All six variants in Zed, on the same file. Only the background and the greys derived from it change.
 
-| State Ash · `#202020` | State Graphite · `#17191d` |
+| State Graphite · `#17191d` | State Ash · `#202020` |
 | :---: | :---: |
-| ![State Ash](screenshots/zed.png) | ![State Graphite](screenshots/zed-graphite.png) |
+| ![State Graphite](screenshots/zed-graphite.png) | ![State Ash](screenshots/zed.png) |
 | **State Midnight · `#0d1117`** | **State Black · `#000000`** |
 | ![State Midnight](screenshots/zed-midnight.png) | ![State Black](screenshots/zed-black.png) |
 | **State Indigo · `#1a1b26`** | **State Carbon · `#121212`** |
@@ -34,8 +34,8 @@ All six variants in Zed, on the same file. Only the background and the greys der
 
 | Color | Hex | Used for |
 | :---: | --- | --- |
-| ![](https://img.shields.io/badge/-%20-202020?style=flat-square) | `#202020` | Background, everywhere (State Ash) |
 | ![](https://img.shields.io/badge/-%20-17191d?style=flat-square) | `#17191d` | Background, everywhere (State Graphite) |
+| ![](https://img.shields.io/badge/-%20-202020?style=flat-square) | `#202020` | Background, everywhere (State Ash) |
 | ![](https://img.shields.io/badge/-%20-0d1117?style=flat-square) | `#0d1117` | Background, everywhere (State Midnight) |
 | ![](https://img.shields.io/badge/-%20-000000?style=flat-square) | `#000000` | Background, everywhere (State Black) |
 | ![](https://img.shields.io/badge/-%20-1a1b26?style=flat-square) | `#1a1b26` | Background, everywhere (State Indigo) |

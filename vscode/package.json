@@ -21,14 +21,14 @@
   "contributes": {
     "themes": [
       {
-        "label": "State Ash",
-        "uiTheme": "vs-dark",
-        "path": "./themes/state-ash-color-theme.json"
-      },
-      {
         "label": "State Graphite",
         "uiTheme": "vs-dark",
         "path": "./themes/state-graphite-color-theme.json"
+      },
+      {
+        "label": "State Ash",
+        "uiTheme": "vs-dark",
+        "path": "./themes/state-ash-color-theme.json"
       },
       {
         "label": "State Midnight",
