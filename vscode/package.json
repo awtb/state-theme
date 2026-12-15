@@ -2,7 +2,7 @@
   "name": "state-theme",
   "displayName": "State",
   "description": "A flat, low-noise dark theme: one background, faint borders, italic comments.",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "publisher": "ilyas-qalandarzoda",
   "author": "Ilyas Qalandarzoda",
   "license": "MIT",
@@ -21,9 +21,9 @@
   "contributes": {
     "themes": [
       {
-        "label": "State",
+        "label": "State Ash",
         "uiTheme": "vs-dark",
-        "path": "./themes/state-color-theme.json"
+        "path": "./themes/state-ash-color-theme.json"
       },
       {
         "label": "State Graphite",
